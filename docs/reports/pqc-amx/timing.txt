@@ -1,0 +1,175 @@
+公開版紀錄摘錄
+
+speed_saber_stack_BHK_neon warmup 1 exit=0
+speed_saber_stack_BHK_neon warmup 2 exit=0
+speed_saber_stack_BHK_neon measurement 3 exit=0
+crypto_kem_keypair: 9375
+crypto_kem_enc: 11916
+crypto_kem_dec: 11875
+speed_saber_stack_BHK_neon measurement 4 exit=0
+crypto_kem_keypair: 9333
+crypto_kem_enc: 12000
+crypto_kem_dec: 11875
+speed_saber_stack_BHK_neon measurement 5 exit=0
+crypto_kem_keypair: 9292
+crypto_kem_enc: 11792
+crypto_kem_dec: 11875
+speed_saber_stack_BHK_amx_polymul warmup 1 exit=0
+speed_saber_stack_BHK_amx_polymul warmup 2 exit=0
+speed_saber_stack_BHK_amx_polymul measurement 3 exit=0
+crypto_kem_keypair: 11958
+crypto_kem_enc: 15084
+crypto_kem_dec: 15291
+speed_saber_stack_BHK_amx_polymul measurement 4 exit=0
+crypto_kem_keypair: 11917
+crypto_kem_enc: 15250
+crypto_kem_dec: 15209
+speed_saber_stack_BHK_amx_polymul measurement 5 exit=0
+crypto_kem_keypair: 11917
+crypto_kem_enc: 15084
+crypto_kem_dec: 15291
+speed_saber_stack_BHK_amx_matmul warmup 1 exit=0
+speed_saber_stack_BHK_amx_matmul warmup 2 exit=0
+speed_saber_stack_BHK_amx_matmul measurement 3 exit=0
+crypto_kem_keypair: 8709
+crypto_kem_enc: 11958
+crypto_kem_dec: 12167
+speed_saber_stack_BHK_amx_matmul measurement 4 exit=0
+crypto_kem_keypair: 8750
+crypto_kem_enc: 11917
+crypto_kem_dec: 12250
+speed_saber_stack_BHK_amx_matmul measurement 5 exit=0
+crypto_kem_keypair: 8708
+crypto_kem_enc: 11875
+crypto_kem_dec: 12125
+speed_matrixvectormulround_saber_stack_BHK_neon warmup 1 exit=0
+speed_matrixvectormulround_saber_stack_BHK_neon warmup 2 exit=0
+speed_matrixvectormulround_saber_stack_BHK_neon measurement 3 exit=0
+MatrixVectorMulRound: 4597
+speed_matrixvectormulround_saber_stack_BHK_neon measurement 4 exit=0
+MatrixVectorMulRound: 3002
+speed_matrixvectormulround_saber_stack_BHK_neon measurement 5 exit=0
+MatrixVectorMulRound: 3511
+speed_matrixvectormulround_saber_stack_BHK_amx_polymul warmup 1 exit=0
+speed_matrixvectormulround_saber_stack_BHK_amx_polymul warmup 2 exit=0
+speed_matrixvectormulround_saber_stack_BHK_amx_polymul measurement 3 exit=0
+MatrixVectorMulRound: 6848
+speed_matrixvectormulround_saber_stack_BHK_amx_polymul measurement 4 exit=0
+MatrixVectorMulRound: 5949
+speed_matrixvectormulround_saber_stack_BHK_amx_polymul measurement 5 exit=0
+MatrixVectorMulRound: 5916
+speed_matrixvectormulround_saber_stack_BHK_amx_matmul warmup 1 exit=0
+speed_matrixvectormulround_saber_stack_BHK_amx_matmul warmup 2 exit=0
+speed_matrixvectormulround_saber_stack_BHK_amx_matmul measurement 3 exit=0
+MatrixVectorMulRound: 2449
+speed_matrixvectormulround_saber_stack_BHK_amx_matmul measurement 4 exit=0
+MatrixVectorMulRound: 1368
+speed_matrixvectormulround_saber_stack_BHK_amx_matmul measurement 5 exit=0
+MatrixVectorMulRound: 1856
+speed_frodokem_640_AES_stack_ref_neon warmup 1 exit=0
+speed_frodokem_640_AES_stack_ref_neon warmup 2 exit=0
+speed_frodokem_640_AES_stack_ref_neon measurement 3 exit=0
+crypto_kem_keypair: 137250
+crypto_kem_enc: 177042
+crypto_kem_dec: 174542
+speed_frodokem_640_AES_stack_ref_neon measurement 4 exit=0
+crypto_kem_keypair: 136875
+crypto_kem_enc: 176958
+crypto_kem_dec: 174375
+speed_frodokem_640_AES_stack_ref_neon measurement 5 exit=0
+crypto_kem_keypair: 137167
+crypto_kem_enc: 177083
+crypto_kem_dec: 174708
+speed_frodokem_640_AES_stack_ref_opt_amx warmup 1 exit=0
+speed_frodokem_640_AES_stack_ref_opt_amx warmup 2 exit=0
+speed_frodokem_640_AES_stack_ref_opt_amx measurement 3 exit=0
+crypto_kem_keypair: 127291
+crypto_kem_enc: 155542
+crypto_kem_dec: 153708
+speed_frodokem_640_AES_stack_ref_opt_amx measurement 4 exit=0
+crypto_kem_keypair: 126791
+crypto_kem_enc: 154375
+crypto_kem_dec: 154958
+speed_frodokem_640_AES_stack_ref_opt_amx measurement 5 exit=0
+crypto_kem_keypair: 126916
+crypto_kem_enc: 155583
+crypto_kem_dec: 152541
+speed_matmul_frodokem_640_AES_stack_ref_neon warmup 1 exit=0
+speed_matmul_frodokem_640_AES_stack_ref_neon warmup 2 exit=0
+speed_matmul_frodokem_640_AES_stack_ref_neon measurement 3 exit=0
+FrodoKEM A*s + e: 75041
+FrodoKEM A*s + e (matmul only): 32416
+FrodoKEM s*A + e: 84000
+FrodoKEM s*A + e (matmul only): 40625
+speed_matmul_frodokem_640_AES_stack_ref_neon measurement 4 exit=0
+FrodoKEM A*s + e: 75083
+FrodoKEM A*s + e (matmul only): 32500
+FrodoKEM s*A + e: 90375
+FrodoKEM s*A + e (matmul only): 41000
+speed_matmul_frodokem_640_AES_stack_ref_neon measurement 5 exit=0
+FrodoKEM A*s + e: 75042
+FrodoKEM A*s + e (matmul only): 32459
+FrodoKEM s*A + e: 84042
+FrodoKEM s*A + e (matmul only): 40542
+speed_matmul_frodokem_640_AES_stack_ref_opt_amx warmup 1 exit=0
+speed_matmul_frodokem_640_AES_stack_ref_opt_amx warmup 2 exit=0
+speed_matmul_frodokem_640_AES_stack_ref_opt_amx measurement 3 exit=0
+FrodoKEM A*s + e: 71417
+FrodoKEM A*s + e (matmul only): 24000
+FrodoKEM s*A + e: 66000
+FrodoKEM s*A + e (matmul only): 16209
+speed_matmul_frodokem_640_AES_stack_ref_opt_amx measurement 4 exit=0
+FrodoKEM A*s + e: 74583
+FrodoKEM A*s + e (matmul only): 23958
+FrodoKEM s*A + e: 66167
+FrodoKEM s*A + e (matmul only): 16208
+speed_matmul_frodokem_640_AES_stack_ref_opt_amx measurement 5 exit=0
+FrodoKEM A*s + e: 70750
+FrodoKEM A*s + e (matmul only): 24541
+FrodoKEM s*A + e: 73209
+FrodoKEM s*A + e (matmul only): 16166
+speed4x_frodokem_640_AES_stack_ref_neon warmup 1 exit=0
+speed4x_frodokem_640_AES_stack_ref_neon warmup 2 exit=0
+speed4x_frodokem_640_AES_stack_ref_neon measurement 3 exit=0
+crypto_kem_enc4x: 466833
+crypto_kem_dec4x: 464625
+speed4x_frodokem_640_AES_stack_ref_neon measurement 4 exit=0
+crypto_kem_enc4x: 466416
+crypto_kem_dec4x: 460333
+speed4x_frodokem_640_AES_stack_ref_neon measurement 5 exit=0
+crypto_kem_enc4x: 467125
+crypto_kem_dec4x: 460042
+speed4x_frodokem_640_AES_stack_ref_opt_amx warmup 1 exit=0
+speed4x_frodokem_640_AES_stack_ref_opt_amx warmup 2 exit=0
+speed4x_frodokem_640_AES_stack_ref_opt_amx measurement 3 exit=0
+crypto_kem_enc4x: 290916
+crypto_kem_dec4x: 285625
+speed4x_frodokem_640_AES_stack_ref_opt_amx measurement 4 exit=0
+crypto_kem_enc4x: 290458
+crypto_kem_dec4x: 286416
+speed4x_frodokem_640_AES_stack_ref_opt_amx measurement 5 exit=0
+crypto_kem_enc4x: 289833
+crypto_kem_dec4x: 283250
+speed4x_matmul_frodokem_640_AES_stack_ref_neon warmup 1 exit=0
+speed4x_matmul_frodokem_640_AES_stack_ref_neon warmup 2 exit=0
+speed4x_matmul_frodokem_640_AES_stack_ref_neon measurement 3 exit=0
+FrodoKEM s*A + e 4x: 236000
+FrodoKEM s*A + e 4x (matmul only): 186709
+speed4x_matmul_frodokem_640_AES_stack_ref_neon measurement 4 exit=0
+FrodoKEM s*A + e 4x: 231625
+FrodoKEM s*A + e 4x (matmul only): 187166
+speed4x_matmul_frodokem_640_AES_stack_ref_neon measurement 5 exit=0
+FrodoKEM s*A + e 4x: 231708
+FrodoKEM s*A + e 4x (matmul only): 186625
+speed4x_matmul_frodokem_640_AES_stack_ref_opt_amx warmup 1 exit=0
+speed4x_matmul_frodokem_640_AES_stack_ref_opt_amx warmup 2 exit=0
+speed4x_matmul_frodokem_640_AES_stack_ref_opt_amx measurement 3 exit=0
+FrodoKEM s*A + e 4x: 69333
+FrodoKEM s*A + e 4x (matmul only): 19875
+speed4x_matmul_frodokem_640_AES_stack_ref_opt_amx measurement 4 exit=0
+FrodoKEM s*A + e 4x: 71542
+FrodoKEM s*A + e 4x (matmul only): 19875
+speed4x_matmul_frodokem_640_AES_stack_ref_opt_amx measurement 5 exit=0
+FrodoKEM s*A + e 4x: 79625
+FrodoKEM s*A + e 4x (matmul only): 19875
+exit=0

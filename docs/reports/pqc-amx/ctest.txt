@@ -1,0 +1,5 @@
+公開版紀錄摘錄
+
+100% tests passed, 0 tests failed out of 1065
+Total Test time (real) = 104.17 sec
+exit=0

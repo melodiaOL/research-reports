@@ -1,0 +1,4 @@
+公開版紀錄摘錄
+
+sudo: a password is required
+exit=1

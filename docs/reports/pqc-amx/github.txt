@@ -1,0 +1,4 @@
+公開版紀錄摘錄
+
+18cce3b4cd17bca25f8b80f00efbd71afb1b0042	HEAD
+exit=0

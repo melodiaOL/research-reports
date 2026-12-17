@@ -1,0 +1,5 @@
+公開版紀錄摘錄
+
+HEAD is now at 18cce3b Code version matching the published paper
+Successfully installed cmake-3.31.10
+exit=0

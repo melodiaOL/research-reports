@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PQC-AMX｜MacBook 實測報告</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf2f5;color:#172c3d;font:16px/1.55 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:24px}header{background:#183549;color:#fff;padding:24px;border-radius:14px}h1,h2,p{margin:0}h1{font-size:clamp(25px,4vw,38px);line-height:1.2;margin:8px 0}h2{font-size:19px;margin-bottom:9px}small{color:#c4e1ee}section,footer{margin-top:16px}.summary{background:#dcefeb;border-left:5px solid #126558;padding:11px 15px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.card,.panel{background:white;border:1px solid #d5e0e7;border-radius:10px;padding:13px}.card strong{display:block;color:#126558;font-size:27px;font-variant-numeric:tabular-nums}.table{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 9px;border-bottom:1px solid #d5e0e7}th{background:#eaf0f4}td:nth-child(n+2){font-variant-numeric:tabular-nums;white-space:nowrap}.gain{color:#126558;font-weight:700}.bars{display:grid;gap:5px}.bar{display:grid;grid-template-columns:7ch 1fr 8ch;align-items:center;gap:8px;font-size:14px}.track{background:#eaf0f4;border-radius:3px;overflow:hidden}.fill{height:10px;background:#557588}.amx{background:#17806f}footer{font-size:13px}a{color:#075e84}details{margin-top:8px}summary{cursor:pointer}@media(max-width:540px){main{padding:12px}.grid{grid-template-columns:1fr}.card strong{display:inline;margin-right:8px}}@media print{@page{size:A4;margin:12mm}body{background:#fff;font-size:13px;print-color-adjust:exact;-webkit-print-color-adjust:exact}main{padding:0}section,footer{margin-top:10px}header,.panel,.card{break-inside:avoid}}
+</style>
+<main>
+<header>
+<small>實機測試 · Apple M2 Pro · 2026-12-18</small>
+<h1>PQC-AMX 效能與正確性</h1>
+<p>在同一台 MacBook 比較 Apple AMX 與 ARM NEON 的密碼運算耗時。</p>
+</header>
+<section class="summary"><h2>結論</h2><p>FrodoKEM-640-AES 的封裝與解封裝在四筆批次時受益最明顯。Saber 的 AMX 矩陣法縮短了金鑰生成時間，封裝與解封裝則接近 NEON。</p></section>
+<section class="grid" aria-label="重點數字">
+<div class="card"><strong>1,065／1,065</strong>專案測試通過，含 66 項 KAT</div>
+<div class="card"><strong>1.08–1.14×</strong>FrodoKEM 單筆操作加速</div>
+<div class="card"><strong>1.61×</strong>FrodoKEM 四筆批次加速</div>
+</section>
+<section class="panel"><h2>差異總覽</h2>
+<div class="table"><table>
+<thead><tr><th scope="col">測項</th><th scope="col">NEON（μs）</th><th scope="col">AMX（μs）</th><th scope="col">加速比</th></tr></thead>
+<tbody>
+<tr><th scope="row">FrodoKEM 四筆封裝</th><td>466.8</td><td>290.5</td><td class="gain">1.61×</td></tr>
+<tr><th scope="row">FrodoKEM 四筆解封裝</th><td>460.3</td><td>285.6</td><td class="gain">1.61×</td></tr>
+<tr><th scope="row">Saber 金鑰生成</th><td>9.33</td><td>8.71</td><td>1.07×</td></tr>
+<tr><th scope="row">Saber 封裝</th><td>11.92</td><td>11.92</td><td>1.00×</td></tr>
+<tr><th scope="row">Saber 解封裝</th><td>11.88</td><td>12.17</td><td>0.98×</td></tr>
+</tbody></table></div>
+</section>
+<section class="panel">
+<h2>四筆 FrodoKEM 封裝延遲</h2>
+<div class="bars" aria-label="四筆封裝延遲，同一尺度，越低越好">
+<div class="bar"><span>NEON</span><div class="track" aria-hidden="true"><div class="fill" style="width:93.36%"></div></div><strong>466.8 μs</strong></div>
+<div class="bar"><span>AMX</span><div class="track" aria-hidden="true"><div class="fill amx" style="width:58.10%"></div></div><strong>290.5 μs</strong></div>
+</div>
+</section>
+<footer>
+<p><strong>論文與測試來源</strong>　測試來自 PQC-AMX 儲存庫，由 CTest 執行，涵蓋運算子、共享秘密一致性及已知答案測試（KAT）。 論文作者為 Décio Luiz Gazzoni Filho、Guilherme Brandão、Gora Adj、Arwa Alblooshi、Isaac A. Canales-Martínez、José Chávez-Saab、Julio López。</p>
+<p><strong>量測條件與限制</strong>　PQC-AMX <code>18cce3b</code>，macOS 26.3.1 (a)。每個目標取三次正式量測的中位數。採單調時鐘，論文 M1／M3 的硬體週期數與取樣時間尚未重測。</p>
+<details><summary>測試方法與原始證據</summary><p><a href="pqc-amx-report.md">完整報告與重跑指令</a> · <a href="ctest.txt">CTest 紀錄</a> · <a href="timing.txt">效能紀錄</a> · <a href="https://opencryptology.org/2024/195">原始論文</a></p></details>
+</footer>
+</main>
+</html>

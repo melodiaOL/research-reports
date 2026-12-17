@@ -1,0 +1,8 @@
+公開版紀錄摘錄
+
+[100%] Linking CXX executable test_saber_stack_BHK_neon
+[100%] Built target test_lightsaber_mmap_BHK_neon
+[100%] Built target test_lightsaber_mmap_BHK_amx_polymul
+[100%] Built target test_lightsaber_mmap_BHK_amx_matmul
+[100%] Built target test_saber_stack_BHK_neon
+exit=0
